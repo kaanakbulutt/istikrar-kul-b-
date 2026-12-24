@@ -1,1 +1,1 @@
-# istikrar-kul-b-
+# istikrar-kulubu
